@@ -1,12 +1,12 @@
-# Enterprise Sales Enablement | Kimberly-Clark
+# Enterprise Sales Enablement — Content House | Kimberly-Clark
 
-**Product Strategy · AI Readiness · Build vs. Buy · Low-Code Innovation**
+**Product Strategy · AI Readiness · Product Execution · Build vs. Buy**
 
 | Project Overview | |
 |---|---|
 | Role | Product Owner |
 | Business Area | Digital Sales Technology |
-| Tools | Figma, Microsoft Power Apps |
+| Tools | Airtable, Figma, Microsoft Power Apps |
 | Business Impact | 25% reduction in commercial CMS cost |
 
 ## Challenge
@@ -16,9 +16,10 @@ Improve sales productivity and enterprise knowledge accessibility while reducing
 ## My Contribution
 
 - Led end-to-end product discovery, user segmentation, and journey mapping.
-- Identified and prioritized product opportunities.
-- Defined a phased roadmap covering content integration, enterprise data integration, and Generative AI enablement.
-- Developed Figma and Microsoft Power Apps prototypes to demonstrate a customized low-code alternative leveraging existing enterprise technology.
+- Translated research findings into product requirements and user stories.
+- Structured a research-driven product backlog with RICE prioritization criteria.
+- Defined a phased product roadmap covering content integration, enterprise data integration, and Generative AI enablement.
+- Developed interactive Figma prototypes and conducted low-code experimentation using Microsoft Power Apps to explore technology feasibility and Build vs. Buy alternatives.
 
 ## Business Outcome
 
@@ -28,14 +29,29 @@ Discovery insights were subsequently leveraged to inform the [GenAI Hub initiati
 
 ## Project Documentation
 
-### Product Discovery & Strategy
+### 01 — Product Discovery, Strategy & Roadmap
 
-[View Product Discovery & Strategy Deck](https://docs.google.com/presentation/d/1fRmIyBdKdlWVGa4hwTpnXvGXIVFz5BPnsivJ5aaCFHU/edit?usp=sharing)
+[View Product Discovery & Strategy Deck — Google Slides](https://docs.google.com/presentation/d/1fRmIyBdKdlWVGa4hwTpnXvGXIVFz5BPnsivJ5aaCFHU/edit?usp=sharing)
 
-### Product Prototypes
+User segmentation, personas, journey mapping, opportunity prioritization, and phased product roadmap.
 
-- Figma Interactive Prototype — link pending.
-- Microsoft Power Apps Prototype — link pending.
+### 02 — Product Execution & Backlog Management
+
+[View User Stories & RICE Prioritization Framework — Airtable](INSERT-READ-ONLY-LINK)
+
+Structured product backlog connecting research evidence, enterprise data sources, pain points, proposed solutions, user stories, and prioritization criteria.
+
+### 03 — Product Experience & Interactive Prototyping
+
+[View Content House Interactive Prototype — Figma](https://www.figma.com/proto/F1a2ADfTqyEmgu3uVnBQ6g/Content-House?node-id=264-13312&starting-point-node-id=217%3A8957)
+
+Interactive product prototype translating business requirements into a proposed enterprise Sales Enablement experience.
+
+### 04 — Low-Code Experimentation & Proof of Concept
+
+[View Low-Code Experiment — Microsoft Power Apps](https://apps.powerapps.com/play/e/default-2481c30d-161c-4809-88dd-60375b8ccbcb/a/eecd1f4e-a42a-4b36-932e-e4eadeab7f3b?tenantId=2481c30d-161c-4809-88dd-60375b8ccbcb&hint=d97809d9-8079-4f10-8545-1847e3044949&source=sharebutton&sourcetime=1797458332491)
+
+Hands-on experimentation to explore the feasibility of replacing third-party CMS software with a customized solution leveraging existing Microsoft enterprise capabilities, without additional third-party CMS licensing costs.
 
 ---
 
