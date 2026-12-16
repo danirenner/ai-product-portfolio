@@ -38,13 +38,13 @@ Includes a proposed AI product evolution toward predictive maintenance and conte
 
 Hypothesis-driven product development exploring how digital monitoring could support infection prevention workflows in healthcare environments.
 
-Includes collaborative technical workshops, iterative prototyping, real end-user validation, and a prospective AI product strategy.
+Includes collaborative workshops with business and technical stakeholders, technical requirements definition, iterative prototyping, real end-user validation, and a prospective AI product strategy.
 
 ### 05 — [Healthcare RAG Assistant | Independent Project](./case-studies/05-healthcare-rag-assistant/README.md)
 
-**Generative AI · RAG · LiteLLM · Healthcare & Longevity**
+**Generative AI · Scientific Knowledge Retrieval · Healthcare & Longevity**
 
-Independent AI experimentation exploring retrieval-augmented generation, LLM integration, and scientific knowledge retrieval to improve access to evidence-based health information.
+Independent AI experimentation exploring retrieval-augmented generation and scientific knowledge retrieval to improve access to evidence-based health information.
 
 *Work in progress.*
 
@@ -53,26 +53,7 @@ Independent AI experimentation exploring retrieval-augmented generation, LLM int
 | Product Strategy | Technical Product Management | AI Enablement |
 |---|---|---|
 | Product Discovery | Data Source Mapping | AI Product Strategy |
-| Product Roadmapping | Business Rules Definition | RAG Exploration |
-| Hypothesis Validation | KPI Calculation Logic | Predictive AI Opportunities |
-| Product Experimentation | Technical Requirements | AI-Assisted Prototyping |
-| Stakeholder Alignment | Engineering Handoff | AI Evaluation Frameworks |
-| User Validation | Enterprise Data Integration | Human-in-the-Loop Design |
-
-## Tools & Technologies
-
-Figma · Figma Make · Microsoft Power Apps · Airtable · LiteLLM · OpenAI API · RAG · GitHub · Mermaid
-
-## Product Philosophy
-
-I believe meaningful innovation happens at the intersection of analytical thinking and building thinking.
-
-My approach combines business understanding, technical collaboration, experimentation, and human-centered product development to transform complex challenges into actionable product opportunities.
-
-## Confidentiality & Portfolio Scope
-
-This portfolio presents selected examples of my professional contributions, independent experimentation, and prospective AI product strategies.
-
-Confidential enterprise information, proprietary production architecture, and actual operational data are excluded.
-
-Proposed AI capabilities and synthetic examples are distinguished from original project deliverables and implemented functionality.
+| Product Roadmapping | Data Semantics | AI Opportunity Identification |
+| Hypothesis Validation | Business Rules Definition | Predictive AI Product Vision |
+| Product Experimentation | KPI Calculation Logic | AI-Assisted Prototyping |
+| Stakeholder Management |
