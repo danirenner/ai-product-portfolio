@@ -159,11 +159,11 @@ The intended application is educational and is not designed to diagnose, prescri
 
 ## 10 — Project Status
 
-This is an ongoing independent learning and experimentation initiative.
+## Product Planning & Execution
 
-The current focus is exploring LLM integration, scientific content organization, and RAG architecture before progressing toward a functional and evaluated product prototype.
+[View Product Roadmap & Execution Plan](./product-roadmap.md)
 
-The proposed architecture, evaluation framework, and roadmap represent the intended product direction rather than completed implementation.
+Proposed execution strategy covering product milestones, MVP prioritization, technical dependencies, risk management, AI evaluation, and investment decision gates.
 
 ## Product Vision
 
