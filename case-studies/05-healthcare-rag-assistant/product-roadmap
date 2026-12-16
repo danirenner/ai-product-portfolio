@@ -1,0 +1,138 @@
+# Healthcare RAG Assistant — Product Roadmap & Execution Plan
+
+**Product Planning · MVP Prioritization · AI Experimentation · Risk Management**
+
+## Product Objective
+
+Explore the feasibility of an evidence-grounded conversational AI product that improves access to scientific health information.
+
+## 01 — Product Roadmap
+
+The proposed 12-week roadmap follows an incremental development approach, prioritizing technical feasibility, knowledge quality, and responsible AI evaluation before broader product validation.
+
+```mermaid
+gantt
+    title Proposed Product Roadmap
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+
+    section Discovery
+    Product Discovery and Scope :a1, 2027-01-04, 14d
+    Technical Feasibility :a2, 2027-01-04, 28d
+
+    section Development
+    Scientific Knowledge Base :b1, 2027-01-18, 28d
+    RAG Integration :b2, 2027-02-01, 28d
+    Conversational MVP :b3, 2027-02-15, 28d
+
+    section Validation
+    AI Evaluation :c1, 2027-03-01, 28d
+    User and Expert Validation :c2, 2027-03-15, 14d
+```
+
+## 02 — Execution Plan & Milestones
+
+| Workstream | Key Deliverable | Acceptance Criteria |
+|---|---|---|
+| Product Discovery | Product scope and hypotheses | Defined problem, target audience, and MVP scope |
+| Technical Feasibility | LLM integration experiment | Successful model integration and response generation |
+| Knowledge Base | Curated scientific dataset | Relevant, authorized, and traceable publications |
+| RAG Integration | Retrieval pipeline | Relevant scientific document retrieval |
+| Conversational MVP | Functional chat interface | End-to-end user workflow |
+| AI Evaluation | Evaluation report | Predefined quality and safety criteria assessed |
+| Product Validation | User and expert feedback | Evidence supporting subsequent product decisions |
+
+## 03 — MVP Prioritization
+
+The initial scope follows the MoSCoW prioritization framework.
+
+| Feature | Priority | Rationale |
+|---|---|---|
+| Scientific document retrieval | Must Have | Core product functionality |
+| Conversational interface | Must Have | Primary user interaction |
+| Source citations | Must Have | Evidence transparency |
+| Medical safety guardrails | Must Have | Responsible AI requirements |
+| Metadata-based filtering | Should Have | Improved retrieval relevance |
+| Multilingual support | Could Have | Broader accessibility |
+| Personalized medical recommendations | Won't Have | Outside the educational MVP scope |
+
+## 04 — Technical Dependencies
+
+```mermaid
+flowchart TD
+    A[Product Scope] --> B[LLM Integration]
+    A --> C[Scientific Knowledge Base]
+    C --> D[Document Processing and Metadata]
+    D --> E[Embeddings and Vector Storage]
+    E --> F[Retrieval Pipeline]
+    B --> G[Conversational MVP]
+    F --> G
+    G --> H[AI Quality and Safety Evaluation]
+    H --> I[User and Expert Validation]
+    I --> J[Product Investment Decision]
+```
+
+## 05 — Risk & Dependency Management
+
+| Risk | Potential Impact | Mitigation Strategy |
+|---|---|---|
+| AI hallucinations | High | Evidence-grounded responses and evaluation |
+| Low-quality scientific sources | High | Scientific content curation |
+| Incorrect citations | High | Source verification and citation testing |
+| Medical misinformation | High | Safety guardrails and expert review |
+| Technical integration complexity | Medium | Incremental experimentation |
+| Model usage costs | Medium | Cost monitoring and model evaluation |
+| Copyright restrictions | High | Authorized or open-access publications |
+
+## 06 — AI Evaluation Framework
+
+| Metric | Evaluation Objective |
+|---|---|
+| Retrieval Relevance | Identify relevant scientific publications |
+| Groundedness | Ensure claims are supported by retrieved evidence |
+| Citation Accuracy | Verify references and associated claims |
+| Response Safety | Identify unsupported medical recommendations |
+| Response Clarity | Evaluate accessibility for non-specialist users |
+| Latency | Assess response time |
+| Cost per Query | Evaluate operational feasibility |
+
+Evaluation thresholds should be established during technical experimentation and reviewed with qualified domain experts.
+
+## 07 — Go/No-Go Decision Gates
+
+```mermaid
+flowchart TD
+    A[Technical Experimentation] --> B{Technical Feasibility Confirmed?}
+    B -->|Yes| C[MVP Development]
+    B -->|No| D[Reassess Technical Approach]
+    D --> A
+
+    C --> E{Quality and Safety Criteria Met?}
+    E -->|Yes| F[Controlled User and Expert Validation]
+    E -->|No| G[Refine Retrieval and Safety]
+    G --> C
+
+    F --> H{Product Value Validated?}
+    H -->|Yes| I[Evaluate Further Investment]
+    H -->|No| J[Iterate or Reassess Product Direction]
+
+    style I fill:#DCFCE7,stroke:#16A34A,color:#14532D
+```
+
+## 08 — Product Management Approach
+
+The execution strategy prioritizes learning and risk reduction over feature volume.
+
+Product investment decisions should be informed by technical feasibility, evidence quality, user value, operational costs, and responsible AI considerations.
+
+## Planning Scope
+
+This roadmap represents a proposed execution plan for an independent AI product experiment.
+
+The timeline, milestones, prioritization, and evaluation framework are illustrative planning artifacts rather than completed deliverables or committed release dates.
+
+---
+
+[Back to Healthcare RAG Assistant](./README.md)
+
+[Back to Portfolio](../../README.md)
