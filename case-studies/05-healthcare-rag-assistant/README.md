@@ -21,7 +21,7 @@ The long-term vision is to make evidence-based health knowledge more accessible,
 
 ## 02 — Product Opportunity
 
-Scientific healthcare information is often fragmented across research publications, technical documentation, and academic databases.
+Scientific longevity healthcare information is often fragmented across research publications, technical documentation, and academic databases.
 
 The product hypothesis is that a conversational interface supported by a curated scientific knowledge base could make relevant research easier to discover, understand, and contextualize.
 
