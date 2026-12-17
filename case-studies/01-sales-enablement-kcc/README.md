@@ -1,4 +1,4 @@
-# Enterprise Sales Enablement — Content House | Kimberly-Clark
+# Enterprise Sales Enablement — Content House 
 
 **Product Strategy · AI Readiness · Product Execution · Build vs. Buy**
 
