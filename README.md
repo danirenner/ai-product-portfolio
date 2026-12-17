@@ -1,4 +1,4 @@
-# Danielle Paula | AI Product Management Portfolio
+# Danielle Renner | AI Product Management Portfolio
 
 **AI Enablement · Technical Product Management · Data Intelligence · Phygital Innovation**
 
