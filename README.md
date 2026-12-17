@@ -32,7 +32,7 @@ Gateway and device monitoring product definition, including data source mapping,
 
 Includes a proposed AI product evolution toward predictive maintenance and contextual operational intelligence.
 
-### 04 — [Project Vision | Kimberly-Clark Professional](./case-studies/04-healthcare-infection-prevention-kcp/README.md)
+### 04 — [Healthcare Infection Prevention Monitoring Tool](./case-studies/04-healthcare-infection-prevention-kcp/README.md)
 
 **Healthcare Innovation · Product Experimentation · Assumption Validation**
 
