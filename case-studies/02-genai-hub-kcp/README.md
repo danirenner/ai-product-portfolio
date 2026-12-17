@@ -1,4 +1,4 @@
-# GenAI Hub — Power Pack | Kimberly-Clark Professional
+# GenAI Hub — Selling Sheets Search
 
 **Enterprise AI Enablement · Contextual Search · Knowledge Integration**
 
