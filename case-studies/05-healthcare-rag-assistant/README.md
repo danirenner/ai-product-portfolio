@@ -161,8 +161,6 @@ The intended application is educational and is not designed to diagnose, prescri
 
 ## Product Planning & Execution
 
-## Product Planning & Execution
-
 [View Product Roadmap & Execution Plan](./product-roadmap)
 
 Proposed execution strategy covering product milestones, MVP prioritization, technical dependencies, risk management, AI evaluation, and investment decision gates.
