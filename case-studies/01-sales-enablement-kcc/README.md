@@ -13,7 +13,15 @@
 
 Improve sales productivity and enterprise knowledge accessibility while reducing commercial CMS costs.
 
-[▶ Watch: End-to-End Product Walkthrough](https://www.loom.com/share/513f954764d34a6f95195701356d4d0c)
+<a href="https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546" target="_blank">
+  <img src="./video-thumbnail" width="500" alt="Play video">
+</a>
+
+<p>
+  <a href="https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546" target="_blank">
+    ▶ Watch: Product Strategy & OKR Definition
+  </a>
+</p>
 
 *From business objectives and OKRs to evidence-based product discovery, stakeholder alignment, low-code prototyping, and Build vs. Buy decisions.*
 
