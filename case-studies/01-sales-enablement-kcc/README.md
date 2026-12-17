@@ -1,37 +1,38 @@
-# Enterprise Sales Enablement — Content House 
+# Enterprise Sales Enablement — Content House
 
 **Product Strategy · AI Readiness · Product Execution · Build vs. Buy**
 
 | Project Overview | |
 |---|---|
-| Role | Product Owner |
-| Business Area | Digital Sales Technology |
-| Tools | Airtable, Figma, Microsoft Power Apps |
-| Business Impact | 25% reduction in commercial CMS cost |
+| **Role** | Product Owner |
+| **Business Area** | Digital Sales Technology |
+| **Tools** | Dovetail, Airtable, Figma, Microsoft Power Apps, SharePoint |
+| **Business Impact** | 25% reduction in commercial CMS cost |
 
 ## Challenge
 
-Improve sales productivity and enterprise knowledge accessibility while reducing dependency on third-party Sales Enablement software.
+Improve sales productivity and enterprise knowledge accessibility while reducing commercial CMS costs.
 
+[▶ Watch: End-to-End Product Walkthrough](https://www.loom.com/share/513f954764d34a6f95195701356d4d0c)
+
+*From business objectives and OKRs to evidence-based product discovery, stakeholder alignment, low-code prototyping, and Build vs. Buy decisions.*
 
 ## My Contribution
 
+- Translated corporate strategic objectives into measurable product key results and prioritized quarterly initiatives.
 - Led end-to-end product discovery, user segmentation, and journey mapping.
+- Created a qualitative data repository connecting user pain points, interview evidence, enterprise systems, and product requirements.
 - Translated research findings into product requirements and user stories.
-- Structured a research-driven product backlog with RICE prioritization criteria.
+- Facilitated collaborative prioritization with business stakeholders.
+- Structured a research-driven product backlog using RICE prioritization criteria.
 - Defined a phased product roadmap covering content integration, enterprise data integration, and Generative AI enablement.
-- Developed interactive Figma prototypes and conducted low-code experimentation using Microsoft Power Apps to explore technology feasibility and Build vs. Buy alternatives.
+- Developed interactive Figma prototypes and conducted low-code experimentation using Microsoft Power Apps and SharePoint to assess technical feasibility and Build vs. Buy alternatives.
 
 ## Product Strategy, Process & Business Outcome
 
-Although organizational adoption barriers prevented the implementation of the proposed low-code solution, the prototype became a strategic negotiation asset, supporting the procurement of a higher-quality commercial CMS at a 25% lower cost.
+Although organizational adoption risks led leadership to select a commercial platform instead of the proposed low-code solution, the prototype became a strategic negotiation asset, supporting the procurement of a commercial CMS at a 25% lower cost.
 
-01. How I translate strategic business objectives into measurable Key Results and prioritize product initiatives.
-[![Watch the video](https://cdn.loom.com/sessions/thumbnails/46df21ca559f4fd3ac7114b9ebeb0546-with-play.gif)](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
-
-[▶ Watch: My OKR Definition Process](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
-
-02. Discovery insights were subsequently leveraged to inform the [GenAI Hub initiative](../02-genai-hub-kcp/README.md).
+Discovery insights were subsequently leveraged to inform the [GenAI Hub initiative](INSERT_GENAI_HUB_LINK).
 
 ## Project Documentation
 
