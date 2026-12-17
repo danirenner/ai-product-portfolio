@@ -13,6 +13,15 @@
 
 Improve sales productivity and enterprise knowledge accessibility while reducing dependency on third-party Sales Enablement software.
 
+## Product Strategy & OKR Definition
+
+How I translate strategic business objectives into 
+measurable Key Results and prioritize product initiatives 
+to drive business outcomes.
+
+[![Watch the video](https://cdn.loom.com/sessions/thumbnails/46df21ca559f4fd3ac7114b9ebeb0546-with-play.gif)](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
+
+[▶ Watch: My Approach to OKR Definition](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
 ## My Contribution
 
 - Led end-to-end product discovery, user segmentation, and journey mapping.
