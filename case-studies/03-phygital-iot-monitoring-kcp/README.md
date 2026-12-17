@@ -1,4 +1,4 @@
-# Onvation — IoT Gateway & Device Monitoring | Kimberly-Clark Professional
+# IoT Gateway & Device Monitoring 
 
 **Technical Product Management · Phygital Innovation · Product Execution · AI Product Vision**
 
