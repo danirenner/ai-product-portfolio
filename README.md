@@ -12,19 +12,19 @@ I am particularly interested in AI enablement and the integration of digital int
 
 ## Selected Product Case Studies
 
-### 01 — [Content House | Kimberly-Clark](./case-studies/01-sales-enablement-kcc/README.md)
+### 01 — [Content House](./case-studies/01-sales-enablement-kcc/README.md)
 
 **Enterprise Sales Enablement · Product Strategy · Low-Code Innovation**
 
 Research-driven product strategy for an enterprise sales enablement platform, exploring content management, data integration, contextual search, and low-code solutions.
 
-### 02 — [GenAI Hub | Kimberly-Clark Professional](./case-studies/02-genai-hub-kcp/README.md)
+### 02 — [GenAI Hub](./case-studies/02-genai-hub-kcp/README.md)
 
 **Generative AI · Enterprise Knowledge Integration · AI Enablement**
 
 AI product experience exploring contextual information retrieval, structured metadata, enterprise knowledge integration, and AI-generated sales content.
 
-### 03 — [Onvation | Kimberly-Clark Professional](./case-studies/03-phygital-iot-monitoring-kcp/README.md)
+### 03 — [Gateway Operational Dashboard](./case-studies/03-phygital-iot-monitoring-kcp/README.md)
 
 **Technical Product Management · IoT · Phygital Innovation · Predictive AI**
 
