@@ -25,7 +25,7 @@ Improve sales productivity and enterprise knowledge accessibility while reducing
 
 Although organizational adoption barriers prevented the implementation of the proposed low-code solution, the prototype became a strategic negotiation asset, supporting the procurement of a higher-quality commercial CMS at a 25% lower cost.
 
-Discovery insights were subsequently leveraged to inform the [GenAI Hub initiative at Kimberly-Clark Professional](../02-genai-hub-kcp/README.md).
+Discovery insights were subsequently leveraged to inform the [GenAI Hub initiative](../02-genai-hub-kcp/README.md).
 
 ## Project Documentation
 
