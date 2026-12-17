@@ -13,15 +13,7 @@
 
 Improve sales productivity and enterprise knowledge accessibility while reducing dependency on third-party Sales Enablement software.
 
-## Product Strategy & OKR Definition
 
-How I translate strategic business objectives into 
-measurable Key Results and prioritize product initiatives 
-to drive business outcomes.
-
-[![Watch the video](https://cdn.loom.com/sessions/thumbnails/46df21ca559f4fd3ac7114b9ebeb0546-with-play.gif)](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
-
-[▶ Watch: My Approach to OKR Definition](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
 ## My Contribution
 
 - Led end-to-end product discovery, user segmentation, and journey mapping.
@@ -30,11 +22,16 @@ to drive business outcomes.
 - Defined a phased product roadmap covering content integration, enterprise data integration, and Generative AI enablement.
 - Developed interactive Figma prototypes and conducted low-code experimentation using Microsoft Power Apps to explore technology feasibility and Build vs. Buy alternatives.
 
-## Business Outcome
+## Product Strategy, Process & Business Outcome
 
 Although organizational adoption barriers prevented the implementation of the proposed low-code solution, the prototype became a strategic negotiation asset, supporting the procurement of a higher-quality commercial CMS at a 25% lower cost.
 
-Discovery insights were subsequently leveraged to inform the [GenAI Hub initiative](../02-genai-hub-kcp/README.md).
+01. How I translate strategic business objectives into measurable Key Results and prioritize product initiatives.
+[![Watch the video](https://cdn.loom.com/sessions/thumbnails/46df21ca559f4fd3ac7114b9ebeb0546-with-play.gif)](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
+
+[▶ Watch: My OKR Definition Process](https://www.loom.com/share/46df21ca559f4fd3ac7114b9ebeb0546)
+
+02. Discovery insights were subsequently leveraged to inform the [GenAI Hub initiative](../02-genai-hub-kcp/README.md).
 
 ## Project Documentation
 
