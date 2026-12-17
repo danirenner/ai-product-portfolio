@@ -1,4 +1,4 @@
-# Project Vision — Healthcare & Infection Prevention | Kimberly-Clark Professional
+# Healthcare & Infection Prevention Data Monitoring Tool
 
 **Product Innovation · Hypothesis-Driven Development · Healthcare Technology · AI Product Vision**
 
